@@ -1,0 +1,23 @@
+name: tfm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # Datos
+  - python-duckdb
+  - pandas
+  - numpy
+  - pyarrow
+  # Modelado
+  - scikit-learn
+  - lightgbm
+  - statsmodels
+  # Visualización
+  - matplotlib
+  - seaborn
+  # Notebooks en VS Code
+  - ipykernel
+
+  - optuna
+  
+  - statsforecast
