@@ -1,0 +1,86 @@
+grupo,modelo,wape,sesgo,filas,promocion,family
+Total,naive_estacional,54.9953,-0.4861,138688,,
+Total,media_movil_28,47.3505,4.8703,138688,,
+Total,estadistico,44.7386,1.4859,138688,,
+Total,lightgbm,41.8879,5.7768,138688,,
+Total,lightgbm_sin_promo,43.1514,7.1005,138688,,
+,naive_estacional,50.8537,-10.0934,14979,con promoción,
+,media_movil_28,44.5448,-26.3402,14979,con promoción,
+,estadistico,40.1382,-10.2129,14979,con promoción,
+,lightgbm,39.5002,8.8548,14979,con promoción,
+,lightgbm_sin_promo,39.0728,-6.1729,14979,con promoción,
+,naive_estacional,55.7409,1.2434,123709,sin promoción,
+,media_movil_28,47.8556,10.4886,123709,sin promoción,
+,estadistico,45.5668,3.5919,123709,sin promoción,
+,lightgbm,42.3177,5.2228,123709,sin promoción,
+,lightgbm_sin_promo,43.8855,9.4899,123709,sin promoción,
+,naive_estacional,61.6141,-21.439,6421,con promoción,DAIRY
+,media_movil_28,46.6272,-24.6221,6421,con promoción,DAIRY
+,estadistico,47.194,-24.1434,6421,con promoción,DAIRY
+,lightgbm,44.5463,10.8814,6421,con promoción,DAIRY
+,lightgbm_sin_promo,43.3063,-22.1935,6421,con promoción,DAIRY
+,naive_estacional,56.7493,3.7872,55227,sin promoción,DAIRY
+,media_movil_28,47.0498,10.6939,55227,sin promoción,DAIRY
+,estadistico,46.8491,5.4868,55227,sin promoción,DAIRY
+,lightgbm,41.9909,4.4013,55227,sin promoción,DAIRY
+,lightgbm_sin_promo,44.3957,11.888,55227,sin promoción,DAIRY
+,naive_estacional,52.7694,-16.9475,4081,con promoción,DELI
+,media_movil_28,46.5885,-25.6241,4081,con promoción,DELI
+,estadistico,42.5413,-19.5216,4081,con promoción,DELI
+,lightgbm,41.403,2.1395,4081,con promoción,DELI
+,lightgbm_sin_promo,43.0008,-12.3877,4081,con promoción,DELI
+,naive_estacional,60.7904,1.6314,18079,sin promoción,DELI
+,media_movil_28,52.9834,13.5111,18079,sin promoción,DELI
+,estadistico,48.0155,5.1714,18079,sin promoción,DELI
+,lightgbm,45.3285,3.8641,18079,sin promoción,DELI
+,lightgbm_sin_promo,48.978,13.8459,18079,sin promoción,DELI
+,naive_estacional,40.813,-0.6365,1087,con promoción,EGGS
+,media_movil_28,33.3912,-7.4252,1087,con promoción,EGGS
+,estadistico,30.2829,1.748,1087,con promoción,EGGS
+,lightgbm,33.2976,13.0573,1087,con promoción,EGGS
+,lightgbm_sin_promo,31.6427,5.4703,1087,con promoción,EGGS
+,naive_estacional,44.2022,-1.0577,7201,sin promoción,EGGS
+,media_movil_28,38.6874,5.588,7201,sin promoción,EGGS
+,estadistico,35.5683,1.6856,7201,sin promoción,EGGS
+,lightgbm,35.0399,7.6609,7201,sin promoción,EGGS
+,lightgbm_sin_promo,35.5786,9.4467,7201,sin promoción,EGGS
+,naive_estacional,55.4868,-10.7036,496,con promoción,FROZEN FOODS
+,media_movil_28,49.3722,-32.251,496,con promoción,FROZEN FOODS
+,estadistico,42.6907,-18.1995,496,con promoción,FROZEN FOODS
+,lightgbm,40.3343,11.5719,496,con promoción,FROZEN FOODS
+,lightgbm_sin_promo,42.9654,-21.4055,496,con promoción,FROZEN FOODS
+,naive_estacional,65.9698,1.575,11984,sin promoción,FROZEN FOODS
+,media_movil_28,60.4302,7.7218,11984,sin promoción,FROZEN FOODS
+,estadistico,54.9267,5.6484,11984,sin promoción,FROZEN FOODS
+,lightgbm,52.5494,5.8958,11984,sin promoción,FROZEN FOODS
+,lightgbm_sin_promo,53.7671,8.2864,11984,sin promoción,FROZEN FOODS
+,naive_estacional,42.2137,-0.5362,1514,con promoción,MEATS
+,media_movil_28,47.7228,-39.7461,1514,con promoción,MEATS
+,estadistico,34.4064,3.2721,1514,con promoción,MEATS
+,lightgbm,34.2693,9.3973,1514,con promoción,MEATS
+,lightgbm_sin_promo,33.5905,5.5158,1514,con promoción,MEATS
+,naive_estacional,50.5342,-1.5338,12486,sin promoción,MEATS
+,media_movil_28,45.474,13.9221,12486,sin promoción,MEATS
+,estadistico,40.103,0.7425,12486,sin promoción,MEATS
+,lightgbm,37.67,4.0791,12486,sin promoción,MEATS
+,lightgbm_sin_promo,38.1278,4.6195,12486,sin promoción,MEATS
+,naive_estacional,47.0671,-1.914,1340,con promoción,POULTRY
+,media_movil_28,39.7238,-20.3498,1340,con promoción,POULTRY
+,estadistico,37.8815,-0.827,1340,con promoción,POULTRY
+,lightgbm,38.7908,10.3027,1340,con promoción,POULTRY
+,lightgbm_sin_promo,38.0296,6.4493,1340,con promoción,POULTRY
+,naive_estacional,59.2037,-0.5275,11796,sin promoción,POULTRY
+,media_movil_28,50.565,9.7931,11796,sin promoción,POULTRY
+,estadistico,48.5736,1.3959,11796,sin promoción,POULTRY
+,lightgbm,46.6401,7.7877,11796,sin promoción,POULTRY
+,lightgbm_sin_promo,47.1081,7.883,11796,sin promoción,POULTRY
+,naive_estacional,54.3121,-30.6474,40,con promoción,PREPARED FOODS
+,media_movil_28,48.6641,-35.8151,40,con promoción,PREPARED FOODS
+,estadistico,47.3194,-33.35,40,con promoción,PREPARED FOODS
+,lightgbm,45.292,-29.2628,40,con promoción,PREPARED FOODS
+,lightgbm_sin_promo,50.0896,-38.3514,40,con promoción,PREPARED FOODS
+,naive_estacional,42.7966,-0.3885,6936,sin promoción,PREPARED FOODS
+,media_movil_28,35.9882,3.4236,6936,sin promoción,PREPARED FOODS
+,estadistico,38.5818,3.3797,6936,sin promoción,PREPARED FOODS
+,lightgbm,33.2739,3.9278,6936,sin promoción,PREPARED FOODS
+,lightgbm_sin_promo,33.2281,4.0487,6936,sin promoción,PREPARED FOODS

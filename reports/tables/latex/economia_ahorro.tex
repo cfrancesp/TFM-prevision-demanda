@@ -1,0 +1,25 @@
+% Generada por src/economia.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Ahorro anual de LightGBM por componente (euros, escenario central)}
+\label{tab:economia_ahorro}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{A: más servicio} & \multicolumn{2}{c}{B: menos inventario} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Concepto & frente a MM & frente a ETS & frente a MM & frente a ETS \\
+\midrule
+Margen recuperado (menos venta perdida) & 130\,394 & 221\,950 & 0 & 0 \\
+Menor coste de mantener inventario & 6\,410 & $-$788 & 11\,518 & 7\,874 \\
+Menor desperdicio & 164\,331 & $-$20\,197 & 295\,311 & 201\,887 \\
+\textbf{Ahorro anual total} & \textbf{301\,134} & \textbf{200\,965} & \textbf{306\,830} & \textbf{209\,762} \\
+Ahorro anual por tienda & 16\,730 & 11\,165 & 17\,046 & 11\,653 \\
+Ahorro sobre el coste de la referencia (\%) & 14,0 & 9,8 & 13,9 & 9,9 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize 18 tiendas y 7 familias; periodo de prueba de 16 días llevado a un año. MM: media móvil de 28 días. A: todos los modelos con $z = 1{,}65$; B: todos con un servicio del 95\,\%. A y B son alternativas y no se suman. Valores negativos: LightGBM cuesta más en ese concepto.}
+\end{table}

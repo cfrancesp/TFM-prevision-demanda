@@ -1,0 +1,43 @@
+grupo,modelo,wape,sesgo,filas,promocion,tipo_demanda,family
+Total,lgbm_r,39.65,-1.47,138560,,,
+Total,lgbm_promo2,39.69,-1.26,138560,,,
+Total,sin_promo,41.36,0.47,138560,,,
+,lgbm_r,36.91,-1.49,15769,con promoción,,
+,lgbm_promo2,37.04,-1.89,15769,con promoción,,
+,sin_promo,39.53,-15.74,15769,con promoción,,
+,lgbm_r,40.21,-1.46,122791,sin promoción,,
+,lgbm_promo2,40.23,-1.14,122791,sin promoción,,
+,sin_promo,41.74,3.78,122791,sin promoción,,
+,lgbm_r,41.28,-4.39,3569,,Errática,
+,lgbm_promo2,41.46,-4.55,3569,,Errática,
+,sin_promo,44.11,-19.99,3569,,Errática,
+,lgbm_r,48.49,0.91,1369,,Intermitente,
+,lgbm_promo2,47.79,-0.14,1369,,Intermitente,
+,sin_promo,51.61,-26.77,1369,,Intermitente,
+,lgbm_r,45.82,1.41,1334,,Irregular,
+,lgbm_promo2,47.01,1.76,1334,,Irregular,
+,sin_promo,49.21,-21.15,1334,,Irregular,
+,lgbm_r,33.99,-0.83,9497,,Suave,
+,lgbm_promo2,34.05,-1.35,9497,,Suave,
+,sin_promo,36.45,-13.21,9497,,Suave,
+,lgbm_r,40.88,-2.45,61616,,,DAIRY
+,lgbm_promo2,40.96,-2.14,61616,,,DAIRY
+,sin_promo,44.02,1.86,61616,,,DAIRY
+,lgbm_r,42.19,1.75,22144,,,DELI
+,lgbm_promo2,42.04,1.28,22144,,,DELI
+,sin_promo,45.03,-0.01,22144,,,DELI
+,lgbm_r,33.65,-1.67,8256,,,EGGS
+,lgbm_promo2,33.64,-2.25,8256,,,EGGS
+,sin_promo,34.31,-0.3,8256,,,EGGS
+,lgbm_r,48.32,-1.01,12448,,,FROZEN FOODS
+,lgbm_promo2,48.41,-0.28,12448,,,FROZEN FOODS
+,sin_promo,49.31,-0.18,12448,,,FROZEN FOODS
+,lgbm_r,34.6,-2.09,14000,,,MEATS
+,lgbm_promo2,34.63,-1.32,14000,,,MEATS
+,sin_promo,35.03,-0.37,14000,,,MEATS
+,lgbm_r,41.32,-0.73,13120,,,POULTRY
+,lgbm_promo2,41.26,-0.59,13120,,,POULTRY
+,sin_promo,41.73,-0.33,13120,,,POULTRY
+,lgbm_r,32.08,-3.88,6976,,,PREPARED FOODS
+,lgbm_promo2,32.98,-3.88,6976,,,PREPARED FOODS
+,sin_promo,31.75,-1.21,6976,,,PREPARED FOODS

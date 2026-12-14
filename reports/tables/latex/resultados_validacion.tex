@@ -1,0 +1,21 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Error de previsión de los modelos en el conjunto de validación (15/07–30/07/2017)}
+\label{tab:resultados_validacion}
+\begin{tabular}{lrrrr}
+\toprule
+Modelo & WAPE (\%) & Sesgo (\%) & MAE & RMSE \\
+\midrule
+Naive estacional & 52,4 & $+$2,4 & 4,06 & 8,76 \\
+Media móvil 28 días & 48,9 & $+$3,9 & 3,78 & 9,12 \\
+ETS & 42,6 & $+$7,1 & 3,30 & 6,95 \\
+LightGBM sin promoción & 41,0 & \textbf{$+$0,9} & 3,17 & 7,03 \\
+LightGBM & \textbf{39,3} & $-$1,0 & \textbf{3,04} & \textbf{6,86} \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize 138\,560 filas tienda-artículo-día. Sesgo positivo: exceso de previsión; negativo: defecto. MAE y RMSE en unidades (kilogramos en carnes y aves). En negrita, el mejor valor de cada columna.}
+\end{table}

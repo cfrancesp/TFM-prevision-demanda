@@ -1,0 +1,22 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{WAPE (\%) de la demanda acumulada por serie según el periodo}
+\label{tab:error_acumulado}
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Validación} & \multicolumn{3}{c}{Prueba} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Periodo & ETS & LightGBM & Dif. (\%) & ETS & LightGBM & Dif. (\%) \\
+\midrule
+1 día & 42,6 & \textbf{39,3} & $-$8 & 44,7 & \textbf{41,9} & $-$6 \\
+2 días & 33,8 & \textbf{30,3} & $-$10 & 35,8 & \textbf{32,5} & $-$9 \\
+7 días & 23,0 & \textbf{19,5} & $-$15 & 24,4 & \textbf{21,2} & $-$13 \\
+16 días & 19,7 & \textbf{15,6} & $-$20 & 19,9 & \textbf{17,3} & $-$13 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize Error de la suma de la demanda de cada serie tienda-artículo en bloques consecutivos de 1, 2, 7 y 16 días del horizonte (solo bloques completos). Dif.: variación relativa del WAPE de LightGBM respecto a ETS.}
+\end{table}

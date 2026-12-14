@@ -1,0 +1,21 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Inventario necesario para un nivel de servicio del 95\,\% (prueba)}
+\label{tab:cobertura_servicio}
+\begin{tabular}{lrr}
+\toprule
+Modelo & Cobertura (días) & Diferencia de LightGBM (\%) \\
+\midrule
+Naive estacional & 1,60 & $-$33 \\
+Media móvil 28 días & 1,40 & $-$23 \\
+ETS & 1,30 & $-$17 \\
+LightGBM sin promoción & 1,15 & $-$6 \\
+LightGBM & \textbf{1,08} & --- \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize Cobertura obtenida por interpolación lineal en la curva servicio--inventario (seis valores de $z$ entre 0 y 3).}
+\end{table}

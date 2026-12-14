@@ -1,0 +1,27 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Hiperparámetros del modelo LightGBM}
+\label{tab:hiperparametros}
+\begin{tabular}{llcr}
+\toprule
+Parámetro & Descripción & Búsqueda & Valor \\
+\midrule
+\texttt{num\_leaves} & Hojas por árbol & 31--255 (log) & 211 \\
+\texttt{min\_data\_in\_leaf} & Filas mínimas por hoja & 20--500 (log) & 95 \\
+\texttt{feature\_fraction} & Fracción de variables por árbol & 0,5--1 & 0,577 \\
+\texttt{bagging\_fraction} & Fracción de filas por árbol & 0,5--1 & 0,898 \\
+\texttt{lambda\_l2} & Regularización L2 & 0,001--10 (log) & 1,51 \\
+\texttt{tweedie\_variance\_power} & Potencia de la varianza Tweedie & 1,1--1,7 & 1,103 \\
+\midrule
+\texttt{learning\_rate} & Tasa de aprendizaje & fija & 0,05 \\
+\texttt{bagging\_freq} & Remuestreo de filas cada iteración & fija & 1 \\
+Iteraciones & Modelo ajustado (parada temprana) & --- & 758 \\
+ & Modelo final (× 1,084) & --- & 822 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize Búsqueda bayesiana con Optuna: 30 ensayos, elegido el ensayo 11 (WAPE de validación 39,6\,\%). Semilla 42. El modelo final se entrena con entrenamiento y validación y escala las iteraciones por la proporción de filas.}
+\end{table}

@@ -1,0 +1,22 @@
+grupo,modelo,wape,sesgo,filas,promocion,tipo_demanda
+Total,lightgbm,39.58,-0.94,138560,,
+Total,lightgbm_promo_r,39.81,-1.13,138560,,
+Total,lightgbm_sin_promo,41.36,0.47,138560,,
+,lightgbm,36.84,-0.63,15769,con promoción,
+,lightgbm_promo_r,37.0,-1.59,15769,con promoción,
+,lightgbm_sin_promo,39.53,-15.74,15769,con promoción,
+,lightgbm,40.14,-1.0,122791,sin promoción,
+,lightgbm_promo_r,40.39,-1.03,122791,sin promoción,
+,lightgbm_sin_promo,41.74,3.78,122791,sin promoción,
+,lightgbm,41.28,-1.9,3569,,Errática
+,lightgbm_promo_r,41.27,-4.23,3569,,Errática
+,lightgbm_sin_promo,44.11,-19.99,3569,,Errática
+,lightgbm,47.03,-1.03,1369,,Intermitente
+,lightgbm_promo_r,48.25,0.45,1369,,Intermitente
+,lightgbm_sin_promo,51.61,-26.77,1369,,Intermitente
+,lightgbm,46.07,-0.38,1334,,Irregular
+,lightgbm_promo_r,45.8,2.06,1334,,Irregular
+,lightgbm_sin_promo,49.21,-21.15,1334,,Irregular
+,lightgbm,33.93,-0.18,9497,,Suave
+,lightgbm_promo_r,34.14,-1.08,9497,,Suave
+,lightgbm_sin_promo,36.45,-13.21,9497,,Suave

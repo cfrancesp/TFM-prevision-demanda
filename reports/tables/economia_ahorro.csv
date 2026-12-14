@@ -1,0 +1,13 @@
+punto,referencia,margen_perdido,mantenimiento,desperdicio,total,total_por_tienda,ahorro_pct,escenario
+A,media_movil_28,69543.5,2734.77,77904.94,150183.21,8343.51,14.25,pesimista
+A,estadistico,118373.14,-336.12,-9574.91,108462.12,6025.67,10.72,pesimista
+B,media_movil_28,0.0,4914.54,139999.48,144914.02,8050.78,13.23,pesimista
+B,estadistico,0.0,3359.79,95709.53,99069.32,5503.85,9.44,pesimista
+A,media_movil_28,130394.05,6409.63,164330.73,301134.41,16729.69,13.99,central
+A,estadistico,221949.64,-787.78,-20197.07,200964.79,11164.71,9.79,central
+B,media_movil_28,0.0,11518.45,295311.41,306829.86,17046.1,13.91,central
+B,estadistico,0.0,7874.5,201887.29,209761.79,11653.43,9.95,central
+A,media_movil_28,184290.26,10050.29,286300.64,480641.2,26702.29,13.58,optimista
+A,estadistico,313688.82,-1235.23,-35187.79,277265.8,15403.66,8.31,optimista
+B,media_movil_28,0.0,18060.94,514498.1,532559.03,29586.61,15.01,optimista
+B,estadistico,0.0,12347.21,351732.52,364079.73,20226.65,10.77,optimista

@@ -1,0 +1,55 @@
+politica,grupo,servicio_pct,dias_rotura_pct,cobertura_dias,venta_perdida
+naive_estacional,Total,96.53,5.333,1.821,35341.628
+naive_estacional,Días con promoción,93.818,13.432,1.171,9605.028
+naive_estacional,DAIRY,96.758,5.397,1.974,11739.369
+naive_estacional,DELI,95.96,5.975,1.883,5099.416
+naive_estacional,EGGS,97.981,4.826,1.435,1478.368
+naive_estacional,FROZEN FOODS,95.609,4.511,2.414,2418.543
+naive_estacional,MEATS,96.295,6.343,1.588,6340.053
+naive_estacional,POULTRY,96.169,5.595,1.783,7363.476
+naive_estacional,PREPARED FOODS,97.657,2.279,1.294,902.403
+media_movil_28,Total,96.494,5.951,1.616,35714.105
+media_movil_28,Días con promoción,92.456,15.909,0.93,11722.315
+media_movil_28,DAIRY,96.743,6.054,1.637,11793.825
+media_movil_28,DELI,95.744,7.184,1.673,5371.52
+media_movil_28,EGGS,98.082,4.85,1.328,1404.561
+media_movil_28,FROZEN FOODS,94.256,5.905,2.068,3164.191
+media_movil_28,MEATS,96.428,6.421,1.642,6113.078
+media_movil_28,POULTRY,96.315,5.481,1.578,7083.393
+media_movil_28,PREPARED FOODS,97.966,2.466,1.217,783.538
+estadistico,Total,95.968,6.927,1.415,41065.299
+estadistico,Días con promoción,92.429,17.464,0.834,11764.05
+estadistico,DAIRY,96.052,7.241,1.508,14297.68
+estadistico,DELI,95.352,7.96,1.422,5866.05
+estadistico,EGGS,97.971,6.105,1.114,1486.338
+estadistico,FROZEN FOODS,94.84,5.946,1.786,2842.265
+estadistico,MEATS,95.866,7.55,1.257,7075.078
+estadistico,POULTRY,95.579,6.593,1.368,8497.86
+estadistico,PREPARED FOODS,97.404,2.982,1.485,1000.029
+lightgbm,Total,97.242,4.944,1.437,28092.9
+lightgbm,Días con promoción,96.237,7.871,1.073,5846.631
+lightgbm,DAIRY,97.643,5.012,1.469,8535.454
+lightgbm,DELI,96.78,5.97,1.458,4063.84
+lightgbm,EGGS,98.775,3.994,1.268,896.801
+lightgbm,FROZEN FOODS,95.551,4.92,1.837,2450.834
+lightgbm,MEATS,96.738,5.314,1.315,5582.618
+lightgbm,POULTRY,96.933,4.415,1.489,5894.658
+lightgbm,PREPARED FOODS,98.264,2.509,1.11,668.695
+lightgbm_sin_promo,Total,97.064,5.147,1.489,29900.607
+lightgbm_sin_promo,Días con promoción,93.811,14.894,0.899,9616.166
+lightgbm_sin_promo,DAIRY,97.3,5.296,1.558,9779.672
+lightgbm_sin_promo,DELI,96.602,6.214,1.589,4288.313
+lightgbm_sin_promo,EGGS,98.779,3.849,1.279,894.529
+lightgbm_sin_promo,FROZEN FOODS,95.41,5.152,1.861,2528.552
+lightgbm_sin_promo,MEATS,96.67,5.371,1.321,5698.934
+lightgbm_sin_promo,POULTRY,96.857,4.659,1.491,6042.406
+lightgbm_sin_promo,PREPARED FOODS,98.265,2.437,1.119,668.201
+perfecta,Total,100.0,0.0,0.066,0.0
+perfecta,Días con promoción,100.0,0.0,0.02,0.0
+perfecta,DAIRY,100.0,0.0,0.068,0.0
+perfecta,DELI,100.0,0.0,0.068,0.0
+perfecta,EGGS,100.0,0.0,0.068,0.0
+perfecta,FROZEN FOODS,100.0,0.0,0.06,0.0
+perfecta,MEATS,100.0,0.0,0.065,0.0
+perfecta,POULTRY,100.0,0.0,0.066,0.0
+perfecta,PREPARED FOODS,100.0,0.0,0.058,0.0

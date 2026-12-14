@@ -1,0 +1,6 @@
+tabla,filas,columnas,desde,hasta,nulos,memoria_MB
+items,4100,4,,,0,0.16
+stores,54,5,,,0,0.0
+oil,1218,2,2013-01-01,2017-08-31,43,0.06
+holidays,350,6,2012-03-02,2017-12-26,0,0.04
+transactions,83488,3,2013-01-01,2017-08-15,0,4.46

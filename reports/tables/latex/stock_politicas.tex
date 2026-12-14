@@ -1,0 +1,26 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Simulación de inventario en el conjunto de prueba por política de previsión ($z = 1{,}65$)}
+\label{tab:stock_politicas}
+\begin{tabular}{lrrrrr}
+\toprule
+& \multicolumn{3}{c}{Total} & \multicolumn{2}{c}{Días con promoción} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-6}
+Política & Servicio (\%) & Roturas (\%) & Cobertura (días) & Servicio (\%) & Roturas (\%) \\
+\midrule
+Naive estacional & 96,5 & 5,3 & 1,82 & 93,8 & 13,4 \\
+Media móvil 28 días & 96,5 & 6,0 & 1,62 & 92,5 & 15,9 \\
+ETS & 96,0 & 6,9 & 1,42 & 92,4 & 17,5 \\
+LightGBM sin promoción & 97,1 & 5,1 & 1,49 & 93,8 & 14,9 \\
+LightGBM & \textbf{97,2} & \textbf{4,9} & 1,44 & \textbf{96,2} & \textbf{7,9} \\
+\midrule
+Previsión perfecta & 100,0 & 0,0 & 0,07 & 100,0 & 0,0 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize Revisión diaria, plazo de reposición de 2 días, venta perdida. Servicio: porcentaje de la demanda servida; roturas: porcentaje de días tienda-artículo con demanda no servida; cobertura: stock medio al cierre en días de demanda. En negrita, el mejor valor entre los modelos; la previsión perfecta es la cota de referencia.}
+\end{table}

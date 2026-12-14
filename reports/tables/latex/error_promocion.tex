@@ -1,0 +1,31 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Error en los días con y sin promoción}
+\label{tab:error_promocion}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{Días con promoción} & \multicolumn{2}{c}{Días sin promoción} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Modelo & WAPE (\%) & Sesgo (\%) & WAPE (\%) & Sesgo (\%) \\
+\midrule
+\multicolumn{5}{l}{\textit{Validación}} \\
+\quad Naive estacional & 45,6 & $-$6,7 & 53,8 & $+$4,2 \\
+\quad Media móvil 28 días & 45,3 & $-$25,7 & 49,7 & $+$9,9 \\
+\quad ETS & 36,7 & $-$6,2 & 43,8 & $+$9,8 \\
+\quad LightGBM sin promoción & 38,4 & $-$13,3 & 41,6 & $+$3,8 \\
+\quad LightGBM & \textbf{36,2} & \textbf{$-$1,2} & \textbf{40,0} & \textbf{$-$0,9} \\
+\midrule
+\multicolumn{5}{l}{\textit{Prueba}} \\
+\quad Naive estacional & 50,9 & $-$10,1 & 55,7 & \textbf{$+$1,2} \\
+\quad Media móvil 28 días & 44,5 & $-$26,3 & 47,9 & $+$10,5 \\
+\quad ETS & 40,1 & $-$10,2 & 45,6 & $+$3,6 \\
+\quad LightGBM sin promoción & \textbf{39,1} & \textbf{$-$6,2} & 43,9 & $+$9,5 \\
+\quad LightGBM & 39,5 & $+$8,9 & \textbf{42,3} & $+$5,2 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize En negrita, el mejor valor de cada columna en cada bloque (sesgo: el más próximo a 0).}
+\end{table}

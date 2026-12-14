@@ -1,0 +1,35 @@
+family,tipo_demanda,filas,pct_volumen,pct_sin_venta,wape
+DAIRY,Errática,12272,16.4,15.9,53.3
+DAIRY,Intermitente,7456,4.1,49.2,63.8
+DAIRY,Irregular,5824,3.1,46.6,73.8
+DAIRY,Sin clasificar,96,0.0,100.0,inf
+DAIRY,Suave,35968,76.5,11.1,34.9
+DELI,Errática,3776,15.8,9.9,44.9
+DELI,Intermitente,3936,5.5,46.1,58.7
+DELI,Irregular,2000,3.1,40.3,66.8
+DELI,Sin clasificar,96,0.0,100.0,inf
+DELI,Suave,12336,75.6,7.6,39.0
+EGGS,Errática,928,12.0,8.6,47.2
+EGGS,Intermitente,928,2.1,43.4,65.7
+EGGS,Irregular,352,1.0,37.5,66.6
+EGGS,Sin clasificar,16,0.0,100.0,inf
+EGGS,Suave,6032,84.9,4.3,30.2
+FROZEN FOODS,Errática,2288,28.2,16.7,43.5
+FROZEN FOODS,Intermitente,1696,2.3,64.8,90.1
+FROZEN FOODS,Irregular,4400,11.2,71.5,101.3
+FROZEN FOODS,Sin clasificar,48,0.0,100.0,inf
+FROZEN FOODS,Suave,4016,58.3,7.1,38.5
+MEATS,Errática,2608,19.7,8.7,40.0
+MEATS,Intermitente,1616,2.2,61.5,69.3
+MEATS,Irregular,1408,4.4,59.8,57.6
+MEATS,Sin clasificar,176,0.0,99.4,1835.5
+MEATS,Suave,8192,73.6,4.3,30.5
+POULTRY,Errática,1984,15.8,14.4,57.5
+POULTRY,Intermitente,1328,2.7,54.6,65.4
+POULTRY,Irregular,1888,3.7,72.2,86.6
+POULTRY,Sin clasificar,208,0.0,100.0,inf
+POULTRY,Suave,7712,77.9,4.3,35.2
+PREPARED FOODS,Errática,336,1.6,78.3,46.9
+PREPARED FOODS,Intermitente,2960,60.4,51.3,31.9
+PREPARED FOODS,Irregular,1264,12.2,68.1,40.6
+PREPARED FOODS,Suave,2416,25.8,84.5,25.9

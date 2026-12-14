@@ -1,0 +1,21 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Evolución del modelo LightGBM durante el desarrollo (validación)}
+\label{tab:evolucion_modelo}
+\begin{tabular}{clrr}
+\toprule
+& Configuración & WAPE (\%) & Sesgo (\%) \\
+\midrule
+1 & Regresión L2 sobre $\log(1+y)$, parámetros iniciales & 40,2 & $-$14,0 \\
+2 & Objetivo Tweedie sobre unidades & 40,1 & $-$0,1 \\
+3 & Hiperparámetros optimizados (Optuna) & 39,6 & $-$0,9 \\
+4 & Ventanas de promoción sin fuga de información & 39,6 & $-$1,5 \\
+\textbf{5} & \textbf{Sistema combinado (días 1--7 y 8--16)} & \textbf{39,3} & \textbf{$-$1,0} \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize Cada fila incorpora el cambio indicado sobre la anterior. Todas las decisiones se tomaron con el bloque de validación; el conjunto de prueba se evaluó una sola vez al final.}
+\end{table}

@@ -1,0 +1,31 @@
+modelo,segmento,grupo,wape,sesgo,mae,rmse,filas
+naive_estacional,total,Total,52.4314,2.3613,4.0558,8.7645,138560
+naive_estacional,family,DAIRY,55.8366,5.1519,3.4903,6.5097,61616
+naive_estacional,family,DELI,57.4632,4.3095,3.4237,6.0761,22144
+naive_estacional,family,EGGS,43.5775,-1.6069,4.0993,8.6004,8256
+naive_estacional,family,FROZEN FOODS,60.8419,1.6052,2.8693,5.6161,12448
+naive_estacional,family,MEATS,44.8436,-1.975,5.6329,13.3229,14000
+naive_estacional,family,POULTRY,52.889,1.8885,8.1584,16.3331,13120
+naive_estacional,family,PREPARED FOODS,38.9799,-0.6561,2.2419,5.7027,6976
+naive_estacional,grupo_tienda,A/D,50.6545,1.9572,4.3368,9.1712,106768
+naive_estacional,grupo_tienda,B/C,62.7285,4.7027,3.1123,7.2333,31792
+naive_estacional,tipo_demanda,Errática,65.3213,4.0818,4.7809,10.8234,24192
+naive_estacional,tipo_demanda,Intermitente,65.8795,0.8035,1.9666,4.7861,19920
+naive_estacional,tipo_demanda,Irregular,91.8592,5.2253,2.3219,7.793,17136
+naive_estacional,tipo_demanda,Sin clasificar,100.0,-100.0,0.0016,0.0395,640
+naive_estacional,tipo_demanda,Suave,46.3835,1.937,4.7912,9.0738,76672
+media_movil_28,total,Total,48.9245,3.8766,3.7845,9.1212,138560
+media_movil_28,family,DAIRY,49.5092,7.031,3.0948,5.8246,61616
+media_movil_28,family,DELI,50.6426,1.5576,3.0173,5.622,22144
+media_movil_28,family,EGGS,40.3747,1.9645,3.798,7.2031,8256
+media_movil_28,family,FROZEN FOODS,59.9842,1.2325,2.8288,6.6036,12448
+media_movil_28,family,MEATS,49.3221,2.732,6.1955,18.0783,14000
+media_movil_28,family,POULTRY,48.8748,2.1014,7.5392,15.041,13120
+media_movil_28,family,PREPARED FOODS,36.5378,2.7615,2.1015,5.6475,6976
+media_movil_28,grupo_tienda,A/D,47.5909,3.4096,4.0745,9.7024,106768
+media_movil_28,grupo_tienda,B/C,56.6524,6.5827,2.8108,6.8159,31792
+media_movil_28,tipo_demanda,Errática,65.675,7.3258,4.8068,13.1099,24192
+media_movil_28,tipo_demanda,Intermitente,58.2483,2.4032,1.7388,4.3794,19920
+media_movil_28,tipo_demanda,Irregular,97.9146,8.073,2.475,10.1807,17136
+media_movil_28,tipo_demanda,Sin clasificar,734.2222,545.3334,0.0115,0.067,640
+media_movil_28,tipo_demanda,Suave,41.7993,2.9859,4.3177,8.2447,76672

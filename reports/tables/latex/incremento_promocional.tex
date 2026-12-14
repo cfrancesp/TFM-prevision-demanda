@@ -1,0 +1,27 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Incremento de la demanda en promoción no anticipado por la historia}
+\label{tab:incremento_promocional}
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Validación} & \multicolumn{3}{c}{Prueba} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Familia & Sesgo con & Sesgo sin & Incremento & Sesgo con & Sesgo sin & Incremento \\
+\midrule
+DAIRY & $-$25,8 & $+$6,7 & \textbf{$+$43,6} & $-$22,2 & $+$11,9 & \textbf{$+$43,8} \\
+DELI & $-$17,9 & $+$10,2 & \textbf{$+$34,3} & $-$12,4 & $+$13,8 & \textbf{$+$29,9} \\
+EGGS & $-$3,4 & 0,0 & \textbf{$+$3,5} & $+$5,5 & $+$9,4 & \textbf{$+$3,8} \\
+FROZEN FOODS & $-$31,7 & $+$2,5 & \textbf{$+$50,1} & $-$21,4 & $+$8,3 & \textbf{$+$37,8} \\
+MEATS & $-$1,8 & $+$0,7 & \textbf{$+$2,6} & $+$5,5 & $+$4,6 & \textbf{$-$0,8} \\
+POULTRY & $-$1,3 & $+$0,1 & \textbf{$+$1,5} & $+$6,4 & $+$7,9 & \textbf{$+$1,3} \\
+PREPARED FOODS$^{a}$ & $-$15,0 & $+$0,4 & \textbf{$+$18,1} & $-$38,4 & $+$4,0 & \textbf{$+$68,8} \\
+\midrule
+Total & $-$13,3 & $+$3,8 & \textbf{$+$19,8} & $-$6,2 & $+$9,5 & \textbf{$+$16,7} \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize Sesgo (\%) del sistema LightGBM sin variables de promoción en los días con y sin promoción; incremento (\%) $= (1 + \text{sesgo sin})/(1 + \text{sesgo con}) - 1$, que cancela el cambio de nivel común a ambos tipos de día. $^{a}$~No interpretable: muy pocas filas con promoción.}
+\end{table}
