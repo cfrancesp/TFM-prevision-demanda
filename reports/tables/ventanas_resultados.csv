@@ -1,0 +1,133 @@
+ventana,modelo,segmento,grupo,wape,sesgo,mae,rmse,filas
+3,naive_estacional,total,Total,53.1833,-5.8561,4.627,10.2884,138224
+3,naive_estacional,family,DAIRY,55.4607,-5.1126,4.083,7.5093,61488
+3,naive_estacional,family,DELI,54.6588,-6.5389,3.5966,6.7742,22048
+3,naive_estacional,family,EGGS,52.582,-8.9218,5.571,14.5436,8256
+3,naive_estacional,family,FROZEN FOODS,64.0305,-5.3056,3.2417,6.5895,12432
+3,naive_estacional,family,MEATS,44.412,-6.7857,5.87,13.001,13936
+3,naive_estacional,family,POULTRY,54.1955,-5.9562,9.3898,19.8216,13104
+3,naive_estacional,family,PREPARED FOODS,41.8506,-1.4553,2.596,7.2112,6960
+3,naive_estacional,promocion,con promoción,48.5109,-15.7324,6.8328,14.672,23284
+3,naive_estacional,promocion,sin promoción,54.9354,-2.1526,4.1802,9.148,114940
+3,naive_estacional,acumulado_16d,Total,22.8516,-5.8561,31.8098,68.4327,8639
+3,media_movil_28,total,Total,50.9484,-3.4317,4.4326,10.5044,138224
+3,media_movil_28,family,DAIRY,52.8683,-1.2666,3.8921,6.9739,61488
+3,media_movil_28,family,DELI,48.5707,-5.0198,3.196,6.2717,22048
+3,media_movil_28,family,EGGS,51.3449,-7.7559,5.4399,14.3551,8256
+3,media_movil_28,family,FROZEN FOODS,60.4225,-1.1847,3.0591,6.6249,12432
+3,media_movil_28,family,MEATS,49.3118,-3.5318,6.5176,18.1182,13936
+3,media_movil_28,family,POULTRY,49.761,-6.0133,8.6215,18.0462,13104
+3,media_movil_28,family,PREPARED FOODS,37.4184,-1.3069,2.3211,6.6191,6960
+3,media_movil_28,promocion,con promoción,46.8934,-24.2312,6.605,17.2435,23284
+3,media_movil_28,promocion,sin promoción,52.4689,4.3677,3.9925,8.5124,114940
+3,media_movil_28,acumulado_16d,Total,20.4052,-3.4317,28.4044,66.4489,8639
+3,estadistico,total,Total,44.5582,-3.9917,3.8766,8.7858,138224
+3,estadistico,family,DAIRY,47.8327,-1.1839,3.5214,6.6839,61488
+3,estadistico,family,DELI,43.0164,-5.0046,2.8305,5.4819,22048
+3,estadistico,family,EGGS,44.2097,-8.0678,4.684,13.9212,8256
+3,estadistico,family,FROZEN FOODS,50.7577,-5.061,2.5698,4.9406,12432
+3,estadistico,family,MEATS,36.3573,-5.9561,4.8054,11.18,13936
+3,estadistico,family,POULTRY,43.8631,-8.0451,7.5997,15.8109,13104
+3,estadistico,family,PREPARED FOODS,45.7188,9.4867,2.836,6.9781,6960
+3,estadistico,promocion,con promoción,40.2182,-18.5116,5.6648,13.2378,23284
+3,estadistico,promocion,sin promoción,46.1857,1.453,3.5144,7.5715,114940
+3,estadistico,acumulado_16d,Total,21.8641,-3.9917,30.4352,72.549,8639
+3,lightgbm,total,Total,41.9822,-5.9467,3.6525,8.3658,138224
+3,lightgbm,family,DAIRY,43.6502,-8.7048,3.2135,5.9507,61488
+3,lightgbm,family,DELI,40.6106,-6.0623,2.6722,5.3447,22048
+3,lightgbm,family,EGGS,38.8081,-6.0285,4.1117,11.4204,8256
+3,lightgbm,family,FROZEN FOODS,49.4251,-5.321,2.5023,4.8585,12432
+3,lightgbm,family,MEATS,37.5184,7.8823,4.9589,11.5679,13936
+3,lightgbm,family,POULTRY,41.7681,-7.5435,7.2367,15.6217,13104
+3,lightgbm,family,PREPARED FOODS,44.8525,-27.9892,2.7822,7.8946,6960
+3,lightgbm,promocion,con promoción,38.5405,-1.8042,5.4285,12.355,23284
+3,lightgbm,promocion,sin promoción,43.2728,-7.5,3.2927,7.2967,114940
+3,lightgbm,acumulado_16d,Total,19.0671,-5.9467,26.5417,59.7696,8639
+2,naive_estacional,total,Total,55.2892,4.691,4.2984,9.5091,138352
+2,naive_estacional,family,DAIRY,55.9004,4.5639,3.6961,6.8952,61536
+2,naive_estacional,family,DELI,61.146,8.2687,3.4064,6.0891,22080
+2,naive_estacional,family,EGGS,50.5562,5.3971,4.8992,12.0295,8256
+2,naive_estacional,family,FROZEN FOODS,66.2988,2.0637,3.113,6.115,12432
+2,naive_estacional,family,MEATS,47.3994,1.2764,5.8533,12.6841,13968
+2,naive_estacional,family,POULTRY,58.6756,6.4538,8.6856,18.461,13120
+2,naive_estacional,family,PREPARED FOODS,42.2507,3.5881,2.4668,7.4616,6960
+2,naive_estacional,promocion,con promoción,46.9773,-5.9248,5.7943,12.1106,22999
+2,naive_estacional,promocion,sin promoción,58.2666,8.4937,4.0001,8.8999,115353
+2,naive_estacional,acumulado_16d,Total,21.9093,4.691,27.2528,57.6146,8647
+2,media_movil_28,total,Total,51.8048,7.7172,4.0275,9.2968,138352
+2,media_movil_28,family,DAIRY,51.0343,7.0161,3.3743,5.8749,61536
+2,media_movil_28,family,DELI,53.7703,12.5881,2.9955,5.5715,22080
+2,media_movil_28,family,EGGS,46.574,2.9066,4.5133,10.2278,8256
+2,media_movil_28,family,FROZEN FOODS,63.212,4.6236,2.9681,6.4054,12432
+2,media_movil_28,family,MEATS,53.4593,4.4307,6.6017,17.4503,13968
+2,media_movil_28,family,POULTRY,52.5151,12.523,7.7737,15.8616,13120
+2,media_movil_28,family,PREPARED FOODS,37.0647,4.8897,2.164,5.6295,6960
+2,media_movil_28,promocion,con promoción,45.6475,-15.1637,5.6303,14.9694,22999
+2,media_movil_28,promocion,sin promoción,54.0104,15.9134,3.7079,7.6802,115353
+2,media_movil_28,acumulado_16d,Total,20.0218,7.7172,24.905,50.0781,8647
+2,estadistico,total,Total,44.9635,7.3983,3.4956,7.5547,138352
+2,estadistico,family,DAIRY,46.7674,8.0028,3.0922,6.0561,61536
+2,estadistico,family,DELI,48.3182,11.8943,2.6918,4.7698,22080
+2,estadistico,family,EGGS,42.0699,9.9928,4.0768,10.4721,8256
+2,estadistico,family,FROZEN FOODS,55.3278,4.6253,2.5979,5.1065,12432
+2,estadistico,family,MEATS,37.943,1.8535,4.6856,10.2149,13968
+2,estadistico,family,POULTRY,44.3013,7.6511,6.5578,13.1239,13120
+2,estadistico,family,PREPARED FOODS,40.5225,8.9387,2.3659,5.2269,6960
+2,estadistico,promocion,con promoción,37.605,-6.0331,4.6383,9.8679,22999
+2,estadistico,promocion,sin promoción,47.5994,12.2095,3.2678,7.0027,115353
+2,estadistico,acumulado_16d,Total,20.6389,7.3983,25.6726,58.5269,8647
+2,lightgbm,total,Total,41.8718,-1.5821,3.2553,7.3085,138352
+2,lightgbm,family,DAIRY,42.4306,-2.6542,2.8055,5.2087,61536
+2,lightgbm,family,DELI,43.7429,1.3604,2.4369,4.5118,22080
+2,lightgbm,family,EGGS,34.6592,0.6182,3.3587,7.185,8256
+2,lightgbm,family,FROZEN FOODS,51.1125,-2.5033,2.3999,4.6997,12432
+2,lightgbm,family,MEATS,38.0544,-5.7807,4.6993,11.7092,13968
+2,lightgbm,family,POULTRY,44.4326,4.1404,6.5773,13.6372,13120
+2,lightgbm,family,PREPARED FOODS,35.5047,-12.2902,2.073,5.5594,6960
+2,lightgbm,promocion,con promoción,37.7472,-1.0028,4.6558,10.4397,22999
+2,lightgbm,promocion,sin promoción,43.3493,-1.7896,2.976,6.5064,115353
+2,lightgbm,acumulado_16d,Total,16.7805,-1.5821,20.8731,47.454,8647
+1,naive_estacional,total,Total,50.5547,-6.1789,4.1191,8.6987,138480
+1,naive_estacional,family,DAIRY,54.8195,-1.9969,3.6183,6.3105,61568
+1,naive_estacional,family,DELI,54.0851,-13.1543,3.4181,6.0046,22128
+1,naive_estacional,family,EGGS,43.4921,-4.1978,4.0546,8.0045,8256
+1,naive_estacional,family,FROZEN FOODS,59.4219,-8.6723,2.8822,5.7202,12448
+1,naive_estacional,family,MEATS,42.3042,-6.028,5.7221,12.9279,13984
+1,naive_estacional,family,POULTRY,49.3912,-10.3878,8.0659,16.7336,13120
+1,naive_estacional,family,PREPARED FOODS,40.666,-2.614,2.4095,6.3528,6976
+1,naive_estacional,promocion,con promoción,45.8163,-13.5131,5.4297,10.8603,22189
+1,naive_estacional,promocion,sin promoción,51.9946,-3.9502,3.869,8.2219,116291
+1,naive_estacional,acumulado_16d,Total,20.4338,-6.1789,26.6384,49.63,8655
+1,media_movil_28,total,Total,50.9821,2.0486,4.1539,10.1701,138480
+1,media_movil_28,family,DAIRY,52.1694,6.168,3.4434,5.841,61568
+1,media_movil_28,family,DELI,49.5041,-3.6256,3.1286,6.0009,22128
+1,media_movil_28,family,EGGS,53.2244,10.0955,4.9619,11.859,8256
+1,media_movil_28,family,FROZEN FOODS,59.2438,2.5871,2.8735,5.9167,12448
+1,media_movil_28,family,MEATS,49.7271,-3.2139,6.7262,20.3676,13984
+1,media_movil_28,family,POULTRY,50.3724,-0.473,8.2261,17.0053,13120
+1,media_movil_28,family,PREPARED FOODS,36.9699,2.13,2.1905,5.7887,6976
+1,media_movil_28,promocion,con promoción,44.6639,-24.032,5.2931,16.6869,22189
+1,media_movil_28,promocion,sin promoción,52.9021,9.9741,3.9365,8.3688,116291
+1,media_movil_28,acumulado_16d,Total,19.9068,2.0486,25.9514,59.7688,8655
+1,estadistico,total,Total,41.6896,-2.7017,3.3968,7.1782,138480
+1,estadistico,family,DAIRY,45.3725,0.6681,2.9948,5.0164,61568
+1,estadistico,family,DELI,43.3478,-8.988,2.7395,4.9037,22128
+1,estadistico,family,EGGS,35.0655,-4.3457,3.269,6.7943,8256
+1,estadistico,family,FROZEN FOODS,48.6609,-4.3828,2.3602,4.4538,12448
+1,estadistico,family,MEATS,34.7954,-4.0388,4.7065,11.2763,13984
+1,estadistico,family,POULTRY,40.4318,-4.1552,6.6028,13.6644,13120
+1,estadistico,family,PREPARED FOODS,40.0929,4.6065,2.3756,5.3288,6976
+1,estadistico,promocion,con promoción,37.9265,-13.3201,4.4947,9.8919,22189
+1,estadistico,promocion,sin promoción,42.8332,0.525,3.1873,6.5336,116291
+1,estadistico,acumulado_16d,Total,18.2545,-2.7017,23.7974,45.2433,8655
+1,lightgbm,total,Total,40.8202,0.3862,3.3259,7.2962,138480
+1,lightgbm,family,DAIRY,43.8462,5.8406,2.894,4.9973,61568
+1,lightgbm,family,DELI,41.7498,-0.3051,2.6385,4.7666,22128
+1,lightgbm,family,EGGS,35.1493,-0.0071,3.2769,6.7699,8256
+1,lightgbm,family,FROZEN FOODS,49.2529,4.9021,2.3889,4.4431,12448
+1,lightgbm,family,MEATS,34.7067,-10.3551,4.6945,11.6054,13984
+1,lightgbm,family,POULTRY,41.2326,-0.5101,6.7336,14.2279,13120
+1,lightgbm,family,PREPARED FOODS,32.0069,-2.9639,1.8965,4.9106,6976
+1,lightgbm,promocion,con promoción,36.8564,-0.8955,4.3679,10.3184,22189
+1,lightgbm,promocion,sin promoción,42.0248,0.7757,3.1271,6.5634,116291
+1,lightgbm,acumulado_16d,Total,17.057,0.3862,22.2363,45.2359,8655

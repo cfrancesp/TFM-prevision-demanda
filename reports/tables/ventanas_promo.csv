@@ -1,0 +1,19 @@
+ventana,dias,modelo,wape,sesgo,mae,rmse,filas
+3,todos,lightgbm,41.9822,-5.9467,3.6525,8.3658,138224
+3,todos,sin_promo,42.9841,-8.0065,3.7397,8.5934,138224
+3,con promoción,lightgbm,38.5405,-1.8042,5.4285,12.355,23284
+3,con promoción,sin_promo,39.2578,-19.967,5.5295,13.0667,23284
+3,sin promoción,lightgbm,43.2728,-7.5,3.2927,7.2967,114940
+3,sin promoción,sin_promo,44.3814,-3.5215,3.3771,7.3634,114940
+2,todos,lightgbm,41.8718,-1.5821,3.2553,7.3085,138352
+2,todos,sin_promo,43.3801,1.0091,3.3725,7.3073,138352
+2,con promoción,lightgbm,37.7472,-1.0028,4.6558,10.4397,22999
+2,con promoción,sin_promo,38.3328,-11.9929,4.728,10.2938,22999
+2,sin promoción,lightgbm,43.3493,-1.7896,2.976,6.5064,115353
+2,sin promoción,sin_promo,45.1881,5.6665,3.1022,6.551,115353
+1,todos,lightgbm,40.8202,0.3862,3.3259,7.2962,138480
+1,todos,sin_promo,42.2977,2.4878,3.4463,7.4344,138480
+1,con promoción,lightgbm,36.8564,-0.8955,4.3679,10.3184,22189
+1,con promoción,sin_promo,37.9604,-11.9388,4.4987,10.4347,22189
+1,sin promoción,lightgbm,42.0248,0.7757,3.1271,6.5634,116291
+1,sin promoción,sin_promo,43.6157,6.8718,3.2455,6.7112,116291

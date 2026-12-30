@@ -1,0 +1,16 @@
+grupo,filas,venta,error_sin,error_con,prev_sin,prev_con,mejora_puntos,ventana
+día con promoción,23284,327959.47,128749.6316,126397.0979,11.2728,13.8311,0.1956,3
+"sin marca, con venta (serie con promos)",50887,540866.5,205571.3575,203454.5632,9.8115,9.4236,0.176,3
+"sin marca, con venta (serie sin promos)",32798,333736.22,123838.4739,124117.2426,8.7131,8.4936,-0.0232,3
+"sin marca, sin venta (serie con promos)",9621,0.0,29725.6111,24958.4904,3.0897,2.5942,0.3964,3
+"sin marca, sin venta (serie sin promos)",21634,0.0,29025.3555,25934.6806,1.3417,1.1988,0.257,3
+día con promoción,22999,283673.9,108740.1627,107079.0046,10.855,12.2105,0.1544,2
+"sin marca, con venta (serie con promos)",48597,470014.47,186067.2727,182782.1337,9.8517,9.1115,0.3054,2
+"sin marca, con venta (serie sin promos)",34354,321905.56,120147.1739,117933.6307,8.9187,8.5107,0.2058,2
+"sin marca, sin venta (serie con promos)",10084,0.0,31833.5142,25506.4165,3.1568,2.5294,0.5882,2
+"sin marca, sin venta (serie sin promos)",22318,0.0,19805.8,17069.6334,0.8874,0.7648,0.2544,2
+día con promoción,22189,262962.5,99821.5434,96918.5675,10.4362,11.7449,0.2573,1
+"sin marca, con venta (serie con promos)",47465,519224.12,195873.1499,192552.0684,10.9086,10.217,0.2943,1
+"sin marca, con venta (serie sin promos)",37036,346119.44,130797.7431,128640.3692,9.6198,9.3055,0.1912,1
+"sin marca, sin venta (serie con promos)",9274,0.0,29106.9032,23518.912,3.1385,2.536,0.4953,1
+"sin marca, sin venta (serie sin promos)",22516,0.0,21648.0171,18947.4238,0.9615,0.8415,0.2393,1
