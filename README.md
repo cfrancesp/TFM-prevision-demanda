@@ -2,7 +2,7 @@
 
 Trabajo Fin de Máster · Máster Universitario en Ciencia de Datos (UOC) · Cecilia Francés Pascual · 2026
 
-Sistema que prevé la venta diaria de cada producto en cada tienda para los 16 días siguientes, mide el efecto de las promociones y convierte la previsión en una recomendación de pedido (stock de seguridad, nivel objetivo y cantidad a pedir). Se ha desarrollado y evaluado con los datos públicos de **Corporación Favorita** (Kaggle): 18 tiendas de Quito y 7 familias de alimentos refrigerados, congelados y preparados.
+Sistema que prevé la venta diaria de cada producto en cada tienda para los 16 días siguientes, mide el incremento de venta asociado a las promociones y convierte la previsión en una recomendación de pedido (stock de seguridad, nivel objetivo y cantidad a pedir). Se ha desarrollado y evaluado con los datos públicos de **Corporación Favorita** (Kaggle): 18 tiendas de Quito y 7 familias de alimentos refrigerados, congelados y preparados.
 
 ## Resultados principales (conjunto de prueba, 31/07–15/08/2017)
 
@@ -15,8 +15,9 @@ Sistema que prevé la venta diaria de cada producto en cada tienda para los 16 d
 | **LightGBM (sistema)** | **41,9** | **+5,8** |
 
 - Con la información de promociones, los días con rotura en los días de oferta bajan del 14,9 % al 7,9 %.
-- Para un servicio del 95 %, el sistema necesita un 23 % menos de inventario que la media móvil.
-- Valoración económica (escenario central): ahorro de alrededor del 14 % del coste de gestionar el stock.
+- Para un servicio del 95 %, el sistema necesita un 23 % menos de inventario que la media móvil con un plazo de reposición de 2 días (un 9 % menos con 7 días).
+- En otras tres ventanas de 16 días, LightGBM es también el modelo con menor WAPE (media de los cuatro periodos: 41,6 %, frente al 44,0 % de ETS).
+- Valoración económica (escenario central): ahorro de alrededor del 14 % del coste de gestionar el stock. Buena parte corresponde a un menor desperdicio, que se estima con un supuesto y no se ha medido.
 
 Todas las cifras y figuras de la memoria están en `reports/`.
 
@@ -65,6 +66,18 @@ python main.py 2017-07-30       # previsión para otra fecha de corte
 
 Cada etapa se omite si sus archivos ya existen. Los modelos de `models/` no se vuelven a entrenar si están presentes, de modo que los resultados del conjunto de prueba se reproducen exactamente. Cada ejecución queda registrada en `reports/pipeline.log`.
 
+### Análisis complementarios
+
+Se ejecutan aparte, después de `python main.py` y en este orden. Necesitan la carpeta `models/`, incluido `optuna_tweedie.json`. No modifican los modelos ni los resultados del conjunto de prueba.
+
+```bash
+python -m src.ventanas          # evaluación en tres ventanas anteriores (entrena modelos)
+python -m src.ventanas_promo    # las mismas ventanas sin variables de promoción (entrena modelos)
+python -m src.comprobar_promo   # de qué días procede la mejora de la información promocional
+python -m src.sensibilidad      # inventario según plazo, nivel de servicio y stock inicial
+python -m src.cuantiles         # prueba piloto con regresión cuantílica (entrena modelos)
+```
+
 ## Módulos principales
 
 | Módulo | Función |
@@ -78,4 +91,7 @@ Cada etapa se omite si sus archivos ya existen. Los modelos de `models/` no se v
 | `inventory` | política de stock, simulación y curva servicio–inventario |
 | `prevision` | función `forecast(fecha_corte)`: previsión y recomendación de pedido |
 | `economia` | valoración económica (ahorro y rentabilidad) |
+| `ventanas`, `ventanas_promo`, `comprobar_promo` | evaluación en ventanas adicionales y aportación de las promociones |
+| `sensibilidad` | análisis de sensibilidad de la política de inventario |
+| `cuantiles` | prueba piloto con regresión cuantílica |
 | `pipeline`, `tablas_latex`, `comprobar_tablas` | orquestación, tablas LaTeX y verificación |
