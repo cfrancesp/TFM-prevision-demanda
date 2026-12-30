@@ -1,0 +1,24 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Error de previsión en cuatro periodos de 16 días (2017)}
+\label{tab:ventanas}
+\begin{tabular}{lrrrrr}
+\toprule
+& \multicolumn{4}{c}{WAPE (\%)} & Sesgo (\%) \\
+Periodo & Naive & Media móvil & ETS & LightGBM & LightGBM \\
+\midrule
+28/05--12/06 & 53,2 & 50,9 & 44,6 & \textbf{42,0} & $-$5,9 \\
+13/06--28/06 & 55,3 & 51,8 & 45,0 & \textbf{41,9} & $-$1,6 \\
+29/06--14/07 & 50,6 & 51,0 & 41,7 & \textbf{40,8} & $+$0,4 \\
+31/07--15/08 (prueba) & 55,0 & 47,4 & 44,7 & \textbf{41,9} & $+$5,8 \\
+\midrule
+Media & 53,5 & 50,3 & 44,0 & \textbf{41,6} & $-$0,3 \\
+Desviación típica & 2,2 & 2,0 & 1,5 & 0,5 & 4,9 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize En cada periodo, los modelos usan solo ventas anteriores a su inicio; LightGBM se entrena de nuevo con los hiperparámetros ya fijados. En negrita, el menor error de cada fila.}
+\end{table}

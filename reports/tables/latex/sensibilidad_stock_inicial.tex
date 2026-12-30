@@ -1,0 +1,21 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Efecto del stock inicial en el servicio y las roturas}
+\label{tab:sensibilidad_stock_inicial}
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Servicio (\%)} & \multicolumn{3}{c}{Días con rotura (\%)} \\
+Stock inicial & MM & ETS & LightGBM & MM & ETS & LightGBM \\
+\midrule
+Nivel objetivo de cada modelo & 96,5 & 96,0 & 97,2 & 6,0 & 6,9 & 4,9 \\
+1 día de venta media & 90,2 & 90,2 & 91,1 & 11,8 & 12,1 & 10,6 \\
+2 días de venta media & 94,8 & 94,6 & 95,7 & 8,2 & 8,7 & 7,0 \\
+4 días de venta media & 96,6 & 96,5 & 97,5 & 5,8 & 6,2 & 4,6 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize Conjunto de prueba, plazo de 2 días y $z = 1{,}65$. MM: media móvil de 28 días. Venta media: la de los 28 días anteriores al inicio del periodo.}
+\end{table}

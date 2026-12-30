@@ -1,0 +1,32 @@
+% Generada por src/tablas_latex.py: no editar a mano
+\begin{table}[htbp]
+\centering
+\small
+\caption{Inventario necesario según el plazo de reposición y el nivel de servicio}
+\label{tab:sensibilidad_plazo}
+\begin{tabular}{rrrrrrr}
+\toprule
+Plazo & Servicio & \multicolumn{3}{c}{Cobertura (días)} & \multicolumn{2}{c}{LightGBM (\%) frente a} \\
+(días) & (\%) & Media móvil & ETS & LightGBM & media móvil & ETS \\
+\midrule
+1 & 90 & 0,57 & 0,53 & 0,43 & $-$25 & $-$19 \\
+ & 95 & 0,92 & 0,84 & 0,71 & $-$22 & $-$15 \\
+ & 99 & 1,88 & 1,80 & 1,57 & $-$17 & $-$13 \\
+\addlinespace
+2 & 90 & 0,90 & 0,84 & 0,70 & $-$22 & $-$17 \\
+ & 95 & 1,40 & 1,30 & 1,08 & $-$23 & $-$17 \\
+ & 99 & 2,76 & 2,74 & 2,25 & $-$19 & $-$18 \\
+\addlinespace
+4 & 90 & 1,44 & 1,33 & 1,15 & $-$20 & $-$14 \\
+ & 95 & 2,13 & 2,06 & 1,70 & $-$20 & $-$17 \\
+ & 99 & 4,34 & 4,35 & 3,41 & $-$22 & $-$22 \\
+\addlinespace
+7 & 90 & 2,46 & 2,51 & 2,28 & $-$7 & $-$9 \\
+ & 95 & 3,38 & 3,56 & 3,08 & $-$9 & $-$13 \\
+ & 99 & 6,51 & 6,91 & 5,51 & $-$15 & $-$20 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.92\linewidth}{\footnotesize Conjunto de prueba. Servicio conseguido en la simulación; cobertura obtenida por interpolación lineal entre valores de $z$. Valores negativos: LightGBM necesita menos inventario. ---: servicio no alcanzado.}
+\end{table}
